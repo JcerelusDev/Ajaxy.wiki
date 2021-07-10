@@ -1,6 +1,2 @@
-#### Welcome to the Ajaxy wiki!
-
-#### How to ude it ?
-It is simple to use.
-
-
+#### AjaxyJs is a lightweight ajax library,
+design to make ajax call faster than usual in a few lines of code.
