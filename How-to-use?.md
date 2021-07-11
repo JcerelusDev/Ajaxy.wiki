@@ -25,5 +25,6 @@ result.innerHTML += " Brand : "+data.brand+"<br>" +" Year : "+data.year+ "<br>"+
 }
 
 ```
+#### the parameter text is the responseType (responseType is the type of the file you are fetching)
 
 You can see the entire example in the example folder within the repository.
