@@ -9,15 +9,20 @@ Then use the output function and the rest depends on you.
 ###### Example : 
 
 ```javascript
-ajaxy("src/info.json","text")
+var result = document.querySelector("#result");
+var url ="src/info.json"
+var ajax = new Ajaxy(url,"text")
 
-function output(resp){
+ajax.output = function(resp){
  datas = JSON.parse(resp)
 for(data of datas.cars){
-document.write(" Brand : "+data.brand+"<br>" +" Year : "+data.year+ "<br>"+" Speed : "+data.speed +"<br><br><br>")
+result.innerHTML += " Brand : "+data.brand+"<br>" +" Year : "+data.year+ "<br>"+" Speed : "+data.speed +"<br><br>"
 
 }
 
+
+
+}
 
 ```
 
