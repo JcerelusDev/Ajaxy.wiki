@@ -4,7 +4,7 @@ It is very easy to work with this tiny library.
 
 First you need to call the ajaxy method .
 
-Then use the output function and the rest depends on you.
+Then use the output method and the rest depends on you.
 
 ###### Example : 
 
