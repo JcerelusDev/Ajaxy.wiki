@@ -29,7 +29,8 @@ result.innerHTML += " Brand : "+data.brand+"<br>" +" Year : "+data.year+ "<br>"+
 
 #### get is the method
  it could be 
-####post 
+
+#### post 
 depending on what you want to achieve.
 
 You can see the entire example in the example folder within the repository.
