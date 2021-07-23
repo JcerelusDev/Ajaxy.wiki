@@ -11,7 +11,7 @@ Then use the output method and the rest depends on you.
 ```javascript
 var result = document.querySelector("#result");
 var url ="src/info.json"
-var ajax = new Ajaxy(url,"text")
+var ajax = new Ajaxy("get",url,"text")
 
 ajax.output = function(resp){
  datas = JSON.parse(resp)
@@ -26,5 +26,8 @@ result.innerHTML += " Brand : "+data.brand+"<br>" +" Year : "+data.year+ "<br>"+
 
 ```
 #### the parameter text is the responseType (responseType is the type of the file you are fetching)
+
+#### get is the method
+ it could be post depending on what you want to achieve.
 
 You can see the entire example in the example folder within the repository.
