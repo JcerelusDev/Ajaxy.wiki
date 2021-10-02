@@ -14,8 +14,8 @@ var url ="src/info.json"
 var ajax = new Ajaxy("get",url,"text")
 
 ajax.output = function(resp){
- datas = JSON.parse(resp)
-for(data of datas.cars){
+ var datas = JSON.parse(resp)
+for(let data of datas.cars){
 result.innerHTML += " Brand : "+data.brand+"<br>" +" Year : "+data.year+ "<br>"+" Speed : "+data.speed +"<br><br>"
 
 }
