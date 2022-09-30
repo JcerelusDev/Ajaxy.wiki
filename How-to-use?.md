@@ -11,21 +11,22 @@ Then use the output method and the rest depends on you.
 ```javascript
 var result = document.querySelector("#result");
 var url ="src/info.json"
-var ajax = new Ajaxy("get",url,"text")
 
-ajax.output = function(resp){
- var datas = JSON.parse(resp)
-for(let data of datas.cars){
-result.innerHTML += " Brand : "+data.brand+"<br>" +" Year : "+data.year+ "<br>"+" Speed : "+data.speed +"<br><br>"
+
+async function getCarInfo(){
+var resp = await Ajaxy("get",url)
+var data = await JSON.parse(resp)
+
+data.cars.forEach(function(car){
+text.innerHTML += 
+car.brand +"&nbsp; &nbsp;"+car.year+"&nbsp; &nbsp;"+car.speed+"<br/>"
+})
 
 }
 
-
-
-}
+getCarInfo()
 
 ```
-#### the parameter text is the responseType (responseType is the type of the file you are fetching)
 
 #### get is the method
  it could be 
