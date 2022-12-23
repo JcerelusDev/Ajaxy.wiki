@@ -28,6 +28,25 @@ getCarInfo()
 
 ```
 
+### Important 
+if you are fetching file like html you don't need to parse the json, because there's no json
+
+```javascript
+var result = document.querySelector("#result");
+var url ="adminpage.html"
+
+
+async function renderPage(){
+var pageFetched = await Ajaxy("get",url)
+
+result.innerHTML = pageFetched
+
+
+renderPage()
+
+
+```
+
 #### get is the method
  it could be 
 #### post 
