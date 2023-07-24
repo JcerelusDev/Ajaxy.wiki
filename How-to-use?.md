@@ -2,9 +2,8 @@
 
 It is very easy to work with this tiny library.
 
-First you need to call the ajaxy method .
+You need to call the Ajaxy method inside of an asynchronous function then use the await keyword.
 
-Then use the output method and the rest depends on you.
 
 ###### Example : 
 
@@ -30,6 +29,9 @@ getCarInfo()
 
 ### Important 
 if you are fetching file like html you don't need to parse the json, because there's no json
+
+
+#### Example for html fetching
 
 ```javascript
 var result = document.querySelector("#result");
